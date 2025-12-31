@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Billi ❤️</title>
+
+<style>
+body{
+    margin:0;
+    background: linear-gradient(135deg,#ff4e8d,#ffb3c6);
+    font-family:'Segoe UI',cursive;
+    color:white;
+}
+
+.container{
+    max-width:430px;
+    margin:auto;
+    padding:20px;
+    text-align:center;
+}
+
+.card{
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(14px);
+    border-radius:30px;
+    padding:25px;
+    box-shadow:0 0 45px rgba(255,0,100,0.5);
+    animation:fadeIn 2s ease;
+}
+
+.main-img{
+    width:190px;
+    height:190px;
+    object-fit:cover;
+    border-radius:50%;
+    border:4px solid white;
+    box-shadow:0 0 30px rgba(255,255,255,0.7);
+}
+
+h1{
+    margin-top:15px;
+    animation:glow 2s infinite alternate;
+}
+
+.heart{
+    font-size:2.5em;
+    animation:beat 1.2s infinite;
+}
+
+p{
+    font-size:1.05em;
+    line-height:1.6;
+    opacity:0;
+    animation:fadeInLine 1s forwards;
+}
+
+@keyframes beat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.3);}
+    100%{transform:scale(1);}
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes glow{
+    from{text-shadow:0 0 5px white;}
+    to{text-shadow:0 0 25px #ffd1dc;}
+}
+
+@keyframes fadeInLine{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* PHOTO GALLERY */
+.gallery{
+    margin-top:25px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+}
+
+.gallery img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+    border-radius:18px;
+    box-shadow:0 0 20px rgba(255,255,255,0.4);
+}
+
+/* VIDEO SECTION */
+.videos{
+    margin-top:25px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.videos video{
+    width:100%;
+    border-radius:18px;
+    box-shadow:0 0 25px rgba(255,255,255,0.4);
+}
+
+button{
+    background:white;
+    color:#ff3d7f;
+    border:none;
+    padding:12px 22px;
+    border-radius:25px;
+    font-size:1em;
+    margin-top:15px;
+}
+
+#secret{
+    display:none;
+    margin-top:15px;
+    text-align:center;
+    font-size:1.05em;
+}
+
+.footer{
+    margin-top:20px;
+    font-size:1em;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 Background Music -->
+<audio autoplay loop>
+    <source src="EnnaSona.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+<div class="card">
+
+    <!-- MAIN PHOTO -->
+    <img src="saree.jpg" class="main-img">
+
+    <h1>For My Billi 🐱❤️</h1>
+    <div class="heart">💖</div>
+
+    <p>
+        Thank you for coming into my life  
+        and making every moment feel magical.
+    </p>
+
+    <p>
+        This year was beautiful because of you,  
+        and I wish the next one is even more romantic.
+    </p>
+
+    <!-- PHOTO GALLERY -->
+    <div class="gallery">
+        <img src="yellow.jpg">
+        <img src="cute.jpg">
+        <img src="couple.jpg">
+        <img src="saree.jpg">
+    </div>
+
+    <!-- VIDEO MEMORIES -->
+    <div class="videos">
+        <video controls>
+            <source src="video1.mp4" type="video/mp4">
+        </video>
+
+        <video controls>
+            <source src="video2.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <button onclick="showSecret()">
+        Tap to read my heart 💌
+    </button>
+
+    <div id="secret">
+        <!-- Romantic lines will appear here -->
+    </div>
+
+    <div class="footer">
+        From your cutiee janu,<br>
+        urf hubby ❤️
+    </div>
+
+</div>
+</div>
+
+<script>
+let messages = [
+    "You are my comfort, my happiness ❤️",
+    "Every moment with you feels like a dream 🌸",
+    "Your smile is my favorite sight 😍",
+    "I fall in love with you more every day 💕",
+    "You are my forever New Year wish 💖",
+    "Being with you makes everything brighter ✨",
+    "I can’t wait to make more memories together 🥰",
+    "Your laugh is my favorite melody 🎶",
+    "You make my heart skip beats every time 💓",
+    "I love the way you hold my hand 🤝",
+    "You are my sunshine on cloudy days ☀️",
+    "With you, even silence feels magical ✨",
+    "I love the way your eyes sparkle when you smile ✨👀",
+    "You are my safe place in this crazy world 🏡❤️",
+    "Life with you is my favorite adventure 🌍💕",
+    "You complete me in ways I never knew I needed 🥰",
+    "Every hug from you feels like home 🤗❤️",
+    "I love dreaming about our future together 💭💖",
+    "You make ordinary moments extraordinary ✨💞",
+    "I’m so lucky to have you by my side 🍀❤️",
+    "Being in your arms is my favorite place 🫂💗",
+    "You are my heart, my soul, my everything 💘",
+    "Forever and always, I choose you 💍💖",
+    "You are the reason behind my smile today 😘🌸",
+    "I love you more than words can say 💌💓",
+    "Every day with you is a blessing 🌟❤️",
+    "You make my life colorful like a rainbow 🌈💖",
+    "I can’t imagine my world without you 🌍💞",
+    "Your voice is my favorite song 🎵💕",
+    "You are my sweetest addiction 🍫❤️"
+];
+
+let index = 0;
+
+function showSecret() {
+    const secretDiv = document.getElementById('secret');
+    secretDiv.style.display = 'block';
+    secretDiv.innerHTML = ""; // Reset if clicked again
+    index = 0;
+
+    function showNextLine() {
+        if(index < messages.length){
+            const p = document.createElement('p');
+            p.textContent = messages[index];
+            p.style.animationDelay = (index * 1.5) + 's'; // fade-in delay
+            secretDiv.appendChild(p);
+            p.style.opacity = 1;
+            index++;
+            setTimeout(showNextLine, 1500);
+        }
+    }
+    showNextLine();
+}
+</script>
+
+</body>
+</html>
